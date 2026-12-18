@@ -18,8 +18,8 @@ function Onboarding({ replace, go }) {
         <div className="row wrap" style={{ justifyContent: "center" }}>
           <button className="btn primary" onClick={() => go("config")}>Definir caixa inicial</button>
           <button className="btn" onClick={() => go("faturas")}>Importar fatura</button>
-          <button className="btn" onClick={() => { if (confirm("Carregar os números de 29/09/2026 (caixa, faturas, recebíveis e meta da Austrália)? Isso substitui os dados atuais.")) replace(seedSet2026()); }}>
-            Carregar meus números de set/2026
+          <button className="btn" onClick={() => { if (confirm("Carregar dados de exemplo (fictícios)? Isso substitui os dados atuais.")) replace(seedSet2026()); }}>
+            Carregar dados de exemplo
           </button>
         </div>
       </Empty>
