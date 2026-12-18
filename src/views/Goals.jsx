@@ -20,7 +20,7 @@ export default function Goals({ s, up, today, month }) {
 
   return (
     <Page title="Metas" sub="Quanto reservar por mês e quanto falta, considerando o caixa projetado.">
-      {s.goals.length === 0 && <div className="card"><Empty title="Nenhuma meta">Crie a primeira abaixo. Ex.: Austrália, jan/2027.</Empty></div>}
+      {s.goals.length === 0 && <div className="card"><Empty title="Nenhuma meta">Crie a primeira abaixo. Ex.: Intercâmbio, jan/2027.</Empty></div>}
       <div className="grid">
         {s.goals.map((g) => {
           const proj = goalProjection(s, g, today);

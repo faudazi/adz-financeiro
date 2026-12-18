@@ -39,7 +39,6 @@ export function emptyState(today = todayISO()) {
   };
 }
 
-/** Números de 29/09/2026 informados no contexto do projeto. Datas de recebimento são hipóteses. */
 /** Dados fictícios de demonstração (nenhum valor real). Carregados em Configurações, "Carregar dados de exemplo". */
 export function seedSet2026() {
   const s = emptyState("2026-09-29");

@@ -7,7 +7,7 @@ import { fmt, parseMoney } from "../lib/format.js";
 import { addMonths, monthLabel, monthOf, monthRange } from "../lib/months.js";
 import { callClaude } from "../lib/parse.js";
 
-const SUGGESTIONS = ["Onde gastei mais?", "Como está meu fluxo até dezembro?", "Onde cortar?", "Quanto preciso guardar por mês para a Austrália?"];
+const SUGGESTIONS = ["Onde gastei mais?", "Como está meu fluxo até dezembro?", "Onde cortar?", "Quanto preciso guardar por mês para a minha meta?"];
 const ACTION = /<acao>([\s\S]*?)<\/acao>/;
 
 function buildContext(s, today, month) {
